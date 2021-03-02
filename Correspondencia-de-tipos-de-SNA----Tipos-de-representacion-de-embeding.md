@@ -1,0 +1,29 @@
+# Tarea 1
+
+Revizar los articules del estado del arte que no spermitan hacer una correspondencia en el analisis de redes sociales ***SNA***  con las distintas representaciones de ***embeddings***
+
+### SNA
+
+1. Clasificacion de vertices
+2. Deteccion de comunidades
+3. Deteccion de Anomalias
+4. Prediccion de enlaces.
+
+
+### Embedding
+
+1. Deep walk
+2. node2vec
+3. Large-scale Information Network Embedding (LINE)
+4. Structural Deep Network embedding (SDNE)
+5. Hierarchical Representation Learning for Networks (HARP)
+
+## Tarea 1.1
+
+Revisar la existencia de una jerarquia entre las tareas ***SNA**
+
+
+# Referencias
+
+1. [Graph Embedding](https://towardsdatascience.com/graph-embeddings-the-summary-cc6075aba007)
+
