@@ -10,7 +10,7 @@ Revizar los artículos del estado del arte que no spermitan hacer una correspond
 4. Prediccion de enlaces.
 
 
-### Embedding
+### Embedding. Revisar el related work del artículo referencia 3
 
 1. Deep walk
 2. node2vec
@@ -27,4 +27,5 @@ Revisar la existencia de una jerarquia entre las tareas ***SNA**
 
 1. [Graph Embedding](https://towardsdatascience.com/graph-embeddings-the-summary-cc6075aba007)
 2. [Tipos de representacion de embedding](https://towardsdatascience.com/overview-of-deep-learning-on-graph-embeddings-4305c10ad4a4)
+3. Hierarchical community structure preserving approach for network embedding
 
