@@ -1,6 +1,6 @@
 # Tarea 1
 
-Revizar los articules del estado del arte que no spermitan hacer una correspondencia en el analisis de redes sociales ***SNA***  con las distintas representaciones de ***embeddings***
+Revizar los artículos del estado del arte que no spermitan hacer una correspondencia en el analisis de redes sociales ***SNA***  con las distintas representaciones de ***embeddings***
 
 ### SNA
 
