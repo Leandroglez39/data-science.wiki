@@ -33,5 +33,8 @@ Revisar la existencia de una jerarquia entre las tareas ***SNA**
 3. Hierarchical community structure preserving approach for network embedding
 4. Sim2vec. Node similarity preserving network embedding
 5. Semi supervised Community Preserving Network Embedding
+6. A Survey on Network Embedding
+7. Graph Embedding Techniques, Applications, and Performance. A Survey
+8. A Survey on Dynamic Network Embedding
 
 
