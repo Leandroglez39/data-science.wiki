@@ -1,6 +1,24 @@
 # Temas analizados
 
-1. 
+* Network Embedding
+* Graph Representation
+
+
+## Caracterizacion general de principales metodos
+
+* Deep Walk
+* Random Walk
+* Line
+* SDNE
+
+
+
+
+## Linea futura de Trabajo
+
+- Pruebas de conceptos
+- Data Sets
+- Graph Representation
 
 
 
