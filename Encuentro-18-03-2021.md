@@ -11,7 +11,7 @@
 * Line
 * SDNE
 
-
+![Network Embedding](D:\ne.png)
 
 
 ## Linea futura de Trabajo
