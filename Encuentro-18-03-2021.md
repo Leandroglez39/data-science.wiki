@@ -11,7 +11,7 @@
 * Line
 * SDNE
 
-![Network Embedding](D:\ne.png)
+![Network Embedding](https://github.com/Leandroglez39/data-science/blob/main/files/ne.png)
 
 
 ## Linea futura de Trabajo
